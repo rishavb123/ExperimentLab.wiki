@@ -1,2 +1,2 @@
-- [ ] Shimmy integration to the RL experiments to allow for more environments 
-- [ ] Unsupervised Generative Model experiment runner
+- Shimmy integration to the RL experiments to allow for more environments 
+- Unsupervised Generative Model experiment runner
